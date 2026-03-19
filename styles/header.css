@@ -44,8 +44,8 @@ header .container {
 }
 
 .profileImg {
-    width: 200px;
-    height: 200px;
+    width: 176px;
+    height: 176px;
     object-fit: cover;
     border-radius: 50%;
 }
